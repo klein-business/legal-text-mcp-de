@@ -1,4 +1,4 @@
-FROM python:3.12-slim@sha256:401f6e1a67dad31a1bd78e9ad22d0ee0a3b52154e6bd30e90be696bb6a3d7461
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 # Required by the official MCP Registry for OCI-package verification.
 # The label must match the `name` field in server.json. Used by the
